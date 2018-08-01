@@ -2,7 +2,7 @@ Welcome to the nlp-adapt-kube wiki!
 
 Discuss:
 
--> Purpose
+-> Overview/Purpose
 
 -> Requirements
 
