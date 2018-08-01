@@ -1,28 +1,16 @@
 # General
 - [[Home]]
 - [[Installation / Getting Started|Installation]]
-- [[Headless Installation]]
-- [[Running BioMedICUS Examples|Running-BioMedICUS]]
-- [[Components and Outputs]]
-- [[Configuration and logging]]
-- [[Performance and Memory Considerations]]
+- [[Running NLP-ADAPT-Kube Examples|Running-BioMedICUS]]
 
 # Features
 - [[TagEx|TagEx-overview]]
 
 # [[Developer|developer-overview]]
-- [[Building from Source]]
-- [[Data Structures and Type System]]
-- [[System and Modules]]
-- [[Adding a type]]
-- [[Processing Components]]
-- [[Configuration and Settings]]
+
 
 ### Components
-- [[Readers]]
-- [[Rtf]]
-- [[TagEx]]
-- [[Social History]]
+
 
 ### [[Data Models]]
 - [[Building vocabulary]]
