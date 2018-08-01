@@ -2,7 +2,7 @@
 `docker build -t image_name .`
 
 * Start minikube VM
-`minikube start`
+`minikube --memory 3000 --cpus 2 start`
 
 * Get service endpoint in browser
 `minikube service es`
