@@ -1,4 +1,4 @@
-Install:
+Install (MacOS and Ubuntu 16.04 >; no RHEL):
 
 * Docker CE (brew install docker)
 
