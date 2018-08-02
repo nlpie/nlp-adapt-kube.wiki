@@ -36,12 +36,12 @@ Ubuntu:
 MacOS: `brew install kubernetes-cli`
 
 Ubuntu:
-`sudo apt-get update && sudo apt-get install -y apt-transport-https`
-`curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -`
-`sudo touch /etc/apt/sources.list.d/kubernetes.list`
-`echo "deb http://apt.kubernetes.io/ kubernetes-xenial main" | sudo tee -a /etc/apt/sources.list.d/kubernetes.list`
-`sudo apt-get update`
-`sudo apt-get install -y kubectl`
+`sudo apt-get update && sudo apt-get install -y apt-transport-https`<br/>
+`curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -`<br/>
+`sudo touch /etc/apt/sources.list.d/kubernetes.list`<br/>
+`echo "deb http://apt.kubernetes.io/ kubernetes-xenial main" | sudo tee -a /etc/apt/sources.list.d/kubernetes.list`<br/>
+`sudo apt-get update`<br/>
+`sudo apt-get install -y kubectl`<br/>
 
 ??? bash-completion (brew install bash-completion)
 
