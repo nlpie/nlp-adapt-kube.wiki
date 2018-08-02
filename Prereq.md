@@ -10,7 +10,7 @@ Ubuntu: (not needed)
 
 MacOS: `brew install ansible`
 
-Ubuntu 16.04<br/>
+Ubuntu 16.04:<br/>
 `sudo apt-get update`<br/>
 `sudo apt-get install software-properties-common`<br/>
 `sudo apt-add-repository ppa:ansible/ansible`<br/>
@@ -21,21 +21,22 @@ Ubuntu 16.04<br/>
 
 MacOS: `brew install caskroom/cask/virtualbox`
 
-Ubuntu:
+Ubuntu:<br/>
 `sudo apt-get install virtualbox`
 
 * minikube (used for local kubernetes cluster development)
 
 MacOS: `brew cask install minikube`
 
-Ubuntu:
+Ubuntu:<br/>
 `curl -Lo minikube https://storage.googleapis.com/minikube/releases/v0.28.2/minikube-linux-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/`
 
 * kubectl:
 
-MacOS: `brew install kubernetes-cli`
+MacOS:<br/> 
+`brew install kubernetes-cli`
 
-Ubuntu:
+Ubuntu:<br/>
 `sudo apt-get update && sudo apt-get install -y apt-transport-https`<br/>
 `curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -`<br/>
 `sudo touch /etc/apt/sources.list.d/kubernetes.list`<br/>
@@ -45,11 +46,12 @@ Ubuntu:
 
 ??? bash-completion (brew install bash-completion)
 
-* argo workflow:
+* Argo workflow:<br/>
+MacOS:<br/>
+`brew install argoproj/tap/argo`<br/>
 
-MacOS: `brew install argoproj/tap/argo`
-
-Ubuntu: `sudo curl -sSL -o /usr/local/bin/argo https://github.com/argoproj/argo/releases/download/v2.1.1/argo-linux-amd64`
+Ubuntu:<br/> 
+`sudo curl -sSL -o /usr/local/bin/argo https://github.com/argoproj/argo/releases/download/v2.1.1/argo-linux-amd64`
 
 * docker.io account
 others?
