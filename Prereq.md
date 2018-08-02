@@ -1,18 +1,21 @@
 Install (MacOS and Ubuntu 16.04 >; no RHEL):
 
-* Docker CE (brew install docker)
+* Docker CE 
+MacOS: `brew install docker`
+
+Ubuntu: (not needed)
 
 * Ansible (used to build source for creation of Docker images) 
 *** Note about need to build Docker images from scratch versus use of private registry
 
 MacOS: `brew install ansible`
 
-Ubuntu 16.04
-`sudo apt-get update`
-`sudo apt-get install software-properties-common`
-`sudo apt-add-repository ppa:ansible/ansible`
-`sudo apt-get update`
-`sudo apt-get install ansible`
+Ubuntu 16.04<br/>
+`sudo apt-get update`<br/>
+`sudo apt-get install software-properties-common`<br/>
+`sudo apt-add-repository ppa:ansible/ansible`<br/>
+`sudo apt-get update`<br/>
+`sudo apt-get install ansible`<br/>
  
 * VirtualBox (@ least version 5.2.8)
 
