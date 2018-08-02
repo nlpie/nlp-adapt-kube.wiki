@@ -1,6 +1,7 @@
 Install (MacOS and Ubuntu 16.04 >; no RHEL):
 
-**Docker CE** 
+**Docker CE** <br/> 
+
 MacOS:<br/> 
 `brew install docker`
 
@@ -19,14 +20,14 @@ Ubuntu 16.04:<br/>
 `sudo apt-get update`<br/>
 `sudo apt-get install ansible`<br/>
  
-**VirtualBox** (@ least version 5.2.8)
+**VirtualBox** (@ least version 5.2.8)<br/> 
 
 MacOS: `brew install caskroom/cask/virtualbox`
 
 Ubuntu:<br/>
 `sudo apt-get install virtualbox`
 
-MiniKube VM (used for local kubernetes cluster development)
+MiniKube VM (used for local kubernetes cluster development)<br/> 
 
 MacOS:<br/> 
 `brew cask install minikube`
@@ -34,7 +35,7 @@ MacOS:<br/>
 Ubuntu:<br/>
 `curl -Lo minikube https://storage.googleapis.com/minikube/releases/v0.28.2/minikube-linux-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/`
 
-**kubectl** (Kubernetes command line utility):
+**kubectl** (Kubernetes command line utility): <br/> 
 
 MacOS:<br/> 
 `brew install kubernetes-cli`
