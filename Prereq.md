@@ -1,8 +1,8 @@
-** System
+## System
 
 Need at least 16 GB RAM and 200 GB disk space (later is due to use of virtualization)
 
-** Installation (MacOS and Ubuntu 16.04 >; no RHEL):
+## Installation (MacOS and Ubuntu 16.04 >; no RHEL):
 
 **Docker CE** <br/> 
 
