@@ -49,12 +49,12 @@ Ubuntu:<br/>
 
 ??? bash-completion (brew install bash-completion)
 
-* Argo workflow (used to control steps in a workflow of Docker containers) :<br/>
+Argo workflow (used to control steps in a workflow of Docker containers) :<br/>
 MacOS:<br/>
 `brew install argoproj/tap/argo`<br/>
 
 Ubuntu:<br/> 
 `sudo curl -sSL -o /usr/local/bin/argo https://github.com/argoproj/argo/releases/download/v2.1.1/argo-linux-amd64`
 
-* docker.io account
+docker.io account
 others?
