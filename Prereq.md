@@ -1,14 +1,16 @@
 Install (MacOS and Ubuntu 16.04 >; no RHEL):
 
-* Docker CE 
-MacOS: `brew install docker`
+Docker CE 
+MacOS:<br/> 
+`brew install docker`
 
 Ubuntu: (not needed)
 
-* Ansible (used to build source for creation of Docker images) 
+Ansible (used to build source for creation of Docker images) 
 *** Note about need to build Docker images from scratch versus use of private registry
 
-MacOS: `brew install ansible`
+MacOS:<br/> 
+`brew install ansible`
 
 Ubuntu 16.04:<br/>
 `sudo apt-get update`<br/>
@@ -17,21 +19,22 @@ Ubuntu 16.04:<br/>
 `sudo apt-get update`<br/>
 `sudo apt-get install ansible`<br/>
  
-* VirtualBox (@ least version 5.2.8)
+VirtualBox (@ least version 5.2.8)
 
 MacOS: `brew install caskroom/cask/virtualbox`
 
 Ubuntu:<br/>
 `sudo apt-get install virtualbox`
 
-* minikube (used for local kubernetes cluster development)
+MiniKube VM (used for local kubernetes cluster development)
 
-MacOS: `brew cask install minikube`
+MacOS:<br/> 
+`brew cask install minikube`
 
 Ubuntu:<br/>
 `curl -Lo minikube https://storage.googleapis.com/minikube/releases/v0.28.2/minikube-linux-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/`
 
-* kubectl:
+kubectl (Kubernetes command line utility):
 
 MacOS:<br/> 
 `brew install kubernetes-cli`
@@ -46,7 +49,7 @@ Ubuntu:<br/>
 
 ??? bash-completion (brew install bash-completion)
 
-* Argo workflow:<br/>
+* Argo workflow (used to control steps in a workflow of Docker containers) :<br/>
 MacOS:<br/>
 `brew install argoproj/tap/argo`<br/>
 
