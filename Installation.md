@@ -1,12 +1,12 @@
-* Start minikube VM
+* Start minikube VM</br>
 We use MiniKube to create a single node Kubernetes cluster. (NB: We are currently working on a single master/multi-node cluster using KubeAdm)
 
 `minikube --memory 3000 --cpus 2 --disk-size 60g start`
 
-* Set environment to MiniKube
+* Set environment to MiniKube</br>
 In order to make all Docker images available to MiniKube, we issue the command `eval $(minikube docker-env)`
 
-* Build Docker image
+* Build Docker image</br>
 Each process within NLP-ADAPT-Kube is containerized using a Docker image. 
 
 To build an image you first need to download and build the source.
@@ -45,7 +45,7 @@ To list all Docker images in the MiniKube cluster, issue the command `docker lis
 * Start Minikube dashboard
 `minikube dashboard`
 
-* SSH to minikube
+* SSH to minikube</br>
 If you need to ssh into the MiniKube cluster, issue the command `minikube ssh`
 
 * Set Kubernetes privileges
@@ -70,4 +70,5 @@ If you need to ssh into the MiniKube cluster, issue the command `minikube ssh`
 `kubectl exec -it <POD ID> -- /bin/bash`
 
 * Stop (delete) MiniKube cluster
-`minikube stop` (`minikube delete` NB: this command destroys everything in the MiniKube environment; only use if you plan on rebuilding everything)
+`minikube stop` 
+(`minikube delete` NB: this command destroys everything in the MiniKube environment; only use if you plan on rebuilding everything)
