@@ -5,7 +5,7 @@ NLP-ADAPT-Kube (Artifact Discovery and Preparation Toolkit for Kubernetes) is a 
 
 Project Goals
 
-- Scalability and performance. NLP-ADAPT-KUBE is designed to process millions of notes across multiple nodes using distributed parallelization.
+- Scalability and performance. NLP-ADAPT-Kube is designed to process millions of notes across multiple nodes using distributed parallelization.
 
 Contact and Support
 ========================================================================================================================
