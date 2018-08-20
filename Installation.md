@@ -10,11 +10,17 @@
 * Start Minikube dashboard
 `minikube dashboard`
 
+* Set environment to MiniKube
+`eval $(minikube docker-env)`
+
 * SSH to minikube
 `minikube ssh`
 
-* SSH to deployed pod
-`kubectl exec -it es-75457dd555-nc5vk -- /bin/bash`
+* Set Kubernetes privileges
+`kubectl create rolebinding default-admin --clusterrole=admin --serviceaccount=default:default`
+
+* Install Argo controllers
+`argo install`
 
 * Submit Argo workflow
 `argo submit ~/development/nlp/nlpie/nlp-adapt/argo/biomedicus-elastic-nlptab-wf.yml`
@@ -27,3 +33,6 @@
    * use Argo UI<br>
    `kubectl patch svc argo-ui -n kube-system -p '{"spec": {"type": "LoadBalancer"}}'`<br>
    `minikube service -n kube-system --url argo-ui`<br>
+
+* SSH to deployed pod
+`kubectl exec -it <POD ID> -- /bin/bash`
