@@ -5,7 +5,34 @@
 `eval $(minikube docker-env)`
 
 * Build Docker image
+Each process within NLP-ADAPT-Kube is containerized using a Docker image. 
+
+To build an image you first need to download and build the source.
+
+The following have Ansible playbooks that do this:
+
+- BioMedICUS
+- cTakes
+- MetaMap
+- Amicus
+
+First, `cd` to the Ansible playbook that you wish to run:
+
+`cd ~/development/nlpie_dev/nlp-adapt-kube/docker/amicus/playbooks`
+
+Then run the Ansible command:
+
+`ansible-playbook amicus.yml`
+
+This will set up all source code needed to build your Docker image.
+
+Next, build the Docker image:
+
+`cd ..`
+
 `docker build -t image_name .`
+
+NB: We will be making the Docker images available as tar files to those that have UMLS SnoMed licensing.
 
 * List Docker images
 `docker list`
