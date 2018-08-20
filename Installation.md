@@ -1,17 +1,20 @@
+* Start minikube VM
+`minikube --memory 3000 --cpus 2 --disk-size 60g start`
+
+* Set environment to MiniKube
+`eval $(minikube docker-env)`
+
 * Build Docker image
 `docker build -t image_name .`
 
-* Start minikube VM
-`minikube --memory 3000 --cpus 2 --disk-size 60g start`
+* List Docker images
+`docker list`
 
 * Get service endpoint in browser
 `minikube service es`
 
 * Start Minikube dashboard
 `minikube dashboard`
-
-* Set environment to MiniKube
-`eval $(minikube docker-env)`
 
 * SSH to minikube
 `minikube ssh`
