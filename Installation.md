@@ -21,9 +21,9 @@
 
 * Monitor Argo workflow<br>
    * get POD ID<br>
-  `Argo list`<br>
- * get POD status<br>
-`Argo get <POD ID>`<br>
- * use Argo UI<br>
-`kubectl patch svc argo-ui -n kube-system -p '{"spec": {"type": "LoadBalancer"}}'`<br>
-`minikube service -n kube-system --url argo-ui`<br>
+   `Argo list`<br>
+   * get POD status<br>
+   `Argo get <POD ID>`<br>
+   * use Argo UI<br>
+   `kubectl patch svc argo-ui -n kube-system -p '{"spec": {"type": "LoadBalancer"}}'`<br>
+   `minikube service -n kube-system --url argo-ui`<br>
