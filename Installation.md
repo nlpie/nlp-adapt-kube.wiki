@@ -1,8 +1,10 @@
 * Start minikube VM
+We use MiniKube to create a single node Kubernetes cluster. (NB: We are currently working on a single master/multi-node cluster using KubeAdm)
+
 `minikube --memory 3000 --cpus 2 --disk-size 60g start`
 
 * Set environment to MiniKube
-`eval $(minikube docker-env)`
+In order to make all Docker images available to MiniKube, we issue the command `eval $(minikube docker-env)`
 
 * Build Docker image
 Each process within NLP-ADAPT-Kube is containerized using a Docker image. 
@@ -35,7 +37,7 @@ Next, build the Docker image:
 NB: We will be making the Docker images available as tar files to those that have UMLS SnoMed licensing.
 
 * List Docker images
-`docker list`
+To list all Docker images in the MiniKube cluster, issue the command `docker list`
 
 * Get service endpoint in browser
 `minikube service es`
@@ -44,7 +46,7 @@ NB: We will be making the Docker images available as tar files to those that hav
 `minikube dashboard`
 
 * SSH to minikube
-`minikube ssh`
+If you need to ssh into the MiniKube cluster, issue the command `minikube ssh`
 
 * Set Kubernetes privileges
 `kubectl create rolebinding default-admin --clusterrole=admin --serviceaccount=default:default`
@@ -66,3 +68,6 @@ NB: We will be making the Docker images available as tar files to those that hav
 
 * SSH to deployed pod
 `kubectl exec -it <POD ID> -- /bin/bash`
+
+* Stop (delete) MiniKube cluster
+`minikube stop` (`minikube delete` NB: this command destroys everything in the MiniKube environment; only use if you plan on rebuilding everything)
