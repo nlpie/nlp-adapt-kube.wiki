@@ -20,8 +20,8 @@
 `argo submit ~/development/nlp/nlpie/nlp-adapt/argo/biomedicus-elastic-nlptab-wf.yml`
 
 * Monitor Argo workflow<br>
- * get POD ID<br>
-`Argo list`<br>
+   * get POD ID<br>
+  `Argo list`<br>
  * get POD status<br>
 `Argo get <POD ID>`<br>
  * use Argo UI<br>
