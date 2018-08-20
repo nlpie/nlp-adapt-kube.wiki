@@ -14,12 +14,9 @@ Contact and Support
 
 For issues or enhancement requests, feel free to submit to the Issues tab on GitHub.
 
-NLP-ADAPT-KUBE is developed by the University of Minnesota Institute for Health Informatics NLP/IE Group with assistance from the Open Health Natural Language Processing (OHNLP) Consortium.
+About Us
+========================================================================================================================
 
--> Requirements
-
--> Setup
-
--> Use
-
--> TODO
+NLP-ADAPT-KUBE is developed by the [University of Minnesota Institute for Health Informatics NLP/IE Group](http://www.bmhi.umn.edu/ihi/research/nlpie/)
+with assistance from the
+[Open Health Natural Language Processing \(OHNLP\) Consortium](http://ohnlp.org/index.php/Main_Page).
