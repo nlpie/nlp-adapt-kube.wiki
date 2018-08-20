@@ -12,7 +12,7 @@ MacOS:<br/>
 Ubuntu: (not needed)
 
 **Ansible** (used to build source for creation of Docker images) 
-*** Note about need to build Docker images from scratch versus use of private registry
+***Note about need to build Docker images from scratch versus use of private registry***
 
 MacOS:<br/> 
 `brew install ansible`
@@ -24,14 +24,14 @@ Ubuntu 16.04:<br/>
 `sudo apt-get update`<br/>
 `sudo apt-get install ansible`<br/>
  
-**VirtualBox** (@ least version 5.2.8)<br/> 
+**VirtualBox** (@ least version 5.2.8)**<br/> 
 
 MacOS: `brew install caskroom/cask/virtualbox`
 
 Ubuntu:<br/>
 `sudo apt-get install virtualbox`
 
-**MiniKube VM (used for local kubernetes cluster development)<br/> 
+**MiniKube VM (used for local kubernetes cluster development)**<br/> 
 
 MacOS:<br/> 
 `brew cask install minikube`
