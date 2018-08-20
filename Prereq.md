@@ -39,6 +39,11 @@ MacOS:<br/>
 Ubuntu:<br/>
 `curl -Lo minikube https://storage.googleapis.com/minikube/releases/v0.28.2/minikube-linux-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/`
 
+***Configure MiniKube (once)
+`minikube config set memory 8000`<br/>
+`minikube config set cpu 2`<br/>
+`minikube set disk-size 100000MB`<br/>
+
 **kubectl** (Kubernetes command line utility): <br/> 
 
 MacOS:<br/> 
