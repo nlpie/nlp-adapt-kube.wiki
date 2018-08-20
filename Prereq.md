@@ -31,7 +31,7 @@ MacOS: `brew install caskroom/cask/virtualbox`
 Ubuntu:<br/>
 `sudo apt-get install virtualbox`
 
-MiniKube VM (used for local kubernetes cluster development)<br/> 
+**MiniKube VM (used for local kubernetes cluster development)<br/> 
 
 MacOS:<br/> 
 `brew cask install minikube`
