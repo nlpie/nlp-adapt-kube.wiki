@@ -19,12 +19,11 @@
 * Submit Argo workflow
 `argo submit ~/development/nlp/nlpie/nlp-adapt/argo/biomedicus-elastic-nlptab-wf.yml`
 
-* Monitor Argo workflow
-** get POD ID
-`Argo list`
-** get POD status
-`Argo get <POD ID>`
-** use Argo UI:
-`kubectl patch svc argo-ui -n kube-system -p '{"spec": {"type": "LoadBalancer"}}'`
-`minikube service -n kube-system --url argo-ui`
-
+* Monitor Argo workflow<br>
+** get POD ID<br>
+`Argo list`<br>
+** get POD status<br>
+`Argo get <POD ID>`<br>
+** use Argo UI<br>
+`kubectl patch svc argo-ui -n kube-system -p '{"spec": {"type": "LoadBalancer"}}'`<br>
+`minikube service -n kube-system --url argo-ui`<br>
