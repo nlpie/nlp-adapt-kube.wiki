@@ -1,12 +1,12 @@
-* Start minikube VM</br>
+* Start minikube VM<br>
 We use MiniKube to create a single node Kubernetes cluster. (NB: We are currently working on a single master/multi-node cluster using KubeAdm)
 
 `minikube --memory 3000 --cpus 2 --disk-size 60g start`
 
-* Set environment to MiniKube</br>
+* Set environment to MiniKube<br>
 In order to make all Docker images available to MiniKube, we issue the command `eval $(minikube docker-env)`
 
-* Build Docker image</br>
+* Build Docker image<br>
 Each process within NLP-ADAPT-Kube is containerized using a Docker image. 
 
 To build an image you first need to download and build the source.
