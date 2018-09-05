@@ -25,7 +25,7 @@
 ->and port 10250 
 ->and sudo iptables -P FORWARD ACCEPT
 
-## CLUSTER/kubeadmn
+## CLUSTER SETUP
 ### Tear down:
 * `kubectl get nodes`
 * `kubectl drain <node name> --delete-local-data --force --ignore-daemonsets`
