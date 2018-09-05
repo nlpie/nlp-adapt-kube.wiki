@@ -1,25 +1,25 @@
 ## PREREQUISITES
 
 ### on each node for each user ->
-sudo groupadd docker
-sudo usermod -aG docker $USER
-sudo chown "$USER":"$USER" /home/"$USER"/.docker -R
-sudo chmod g+rwx "/home/$USER/.docker" -R
-sudo usermod -aG docker $USER
+* `sudo groupadd docker`
+* `sudo usermod -aG docker $USER`
+* `sudo chown "$USER":"$USER" /home/"$USER"/.docker -R`
+* `sudo chmod g+rwx "/home/$USER/.docker" -R`
+* `sudo usermod -aG docker $USER`
 
 ### each node:
-sudo su -
-echo '1' > /proc/sys/net/bridge/bridge-nf-call-iptables 
+* `sudo su -`
+* `echo '1' > /proc/sys/net/bridge/bridge-nf-call-iptables `
 
 ## install docker and kubeadm, kubectl, kubelet as per https://kubernetes.io/docs/setup/independent/install-kubeadm/
 
-sudo su -
-systemctl enable docker && systemctl start docker
-systemctl enable kubelet && systemctl start kubelet
+* `sudo su -`
+* `systemctl enable docker && systemctl start docker`
+* `systemctl enable kubelet && systemctl start kubelet`
 
-sudo iptables -I INPUT -p tcp -m tcp --dport 6443 -j ACCEPT
-sudo /sbin/service iptables save
-sudo service iptables restart
+* `sudo iptables -I INPUT -p tcp -m tcp --dport 6443 -j ACCEPT`
+* `sudo /sbin/service iptables save`
+* `sudo service iptables restart`
 
 ->also add ports 443 for port forwarding
 ->and port 10250 
