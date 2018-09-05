@@ -1,7 +1,8 @@
 # General
 - [[Home]]
 - [[Prerequisites|Prereq]]
-- [[Installation / Getting Started|Installation]]
+- [[Installation MiniKube/ Getting Started|Installation]]
+- [[Installation kubeadm/ Getting Started|Installation-kubeadm]]
 - [[Running NLP-ADAPT-Kube Examples|Running-BioMedICUS]]
 
 # Features
