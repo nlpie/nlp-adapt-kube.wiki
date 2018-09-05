@@ -17,13 +17,13 @@ sudo su -
 systemctl enable docker && systemctl start docker
 systemctl enable kubelet && systemctl start kubelet
 
-
 sudo iptables -I INPUT -p tcp -m tcp --dport 6443 -j ACCEPT
 sudo /sbin/service iptables save
 sudo service iptables restart
 
-# also add port 443 for port forwarding
-# and sudo iptables -P FORWARD ACCEPT
+->also add ports 443 for port forwarding
+->and port 10250 
+->and sudo iptables -P FORWARD ACCEPT
 
 ## CLUSTER/kubeadmn
 ### Tear down:
