@@ -12,8 +12,7 @@
 * `echo '1' > /proc/sys/net/bridge/bridge-nf-call-iptables 
 
 ### Disable swap:
-* sudo swapoff -a
-or for permanent solution: 
+* sudo swapoff -a (or for permanent solution:)
 * sudo vi /etc/fstab and edit out swap drive`
 
 ## install docker and kubeadm, kubectl, kubelet as per https://kubernetes.io/docs/setup/independent/install-kubeadm/
