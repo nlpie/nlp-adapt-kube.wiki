@@ -1,8 +1,9 @@
 ## System
 
-Need at least 16 GB RAM and 200 GB disk space (later is due to use of virtualization)
+Minikube single node cluster: Need at least 16 GB RAM and 200 GB disk space (later is due to use of virtualization)
+Kubeadm cluster: 100 GB for persistent storage; 100 GB for each node cluster; 8 GB RAM per node; 4 cpu cores per node; minimum number of nodes should be number of annotator engines plus 1 (so if you are running CLAMP, cTAKES, MetaMap and BioMediCUS, then you should have 5 nodes).
 
-## Installation (MacOS and Ubuntu 16.04 >)
+## Minikube Installation (MacOS and Ubuntu 16.04 >) (for Kubeadm, see
 
 **Docker CE** <br/> 
 
