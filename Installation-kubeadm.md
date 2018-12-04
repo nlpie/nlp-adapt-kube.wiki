@@ -25,10 +25,15 @@
 * sudo swapoff -a (or for permanent solution:)
 * sudo vi /etc/fstab and edit out swap drive`
 
+### On master node only
 * `sudo iptables -I INPUT -p tcp -m tcp --dport 6443 -j ACCEPT` (NB: may need OVERRIDE rule, depending on policy)
 * `sudo /sbin/service iptables save`
 * `sudo service iptables restart`
 
+### On worker nodes
+* `sudo iptables -I INPUT -p tcp -m tcp --dport 10250 -j ACCEPT` (NB: may need OVERRIDE rule, depending on policy)
+* `sudo /sbin/service iptables save`
+* `sudo service iptables restart`
 
 ## CLUSTER SETUP
 * see [Creating a cluster](https://kubernetes.io/docs/setup/independent/create-cluster-kubeadm/)
