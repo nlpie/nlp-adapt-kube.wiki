@@ -49,8 +49,9 @@
 * `sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config`
 * `sudo chown $(id -u):$(id -g) $HOME/.kube/config`
 
-## run command returned by `kubeinit` (`sudo kubeadm join (token and csr output here)`) with token output on all nodes to join
-* To add new nodes in existing cluster: `kubeadm token create --print-join-command`
+## Joining nodes to mastder:
+* run command returned by `kubeinit` (`sudo kubeadm join (token and csr output here)`) with token output on all nodes to join
+* to add new nodes in existing cluster: `kubeadm token create --print-join-command`
 
 ## Issues:
 * CoreDNS not routing properly: [Modified CoreDNS service to resolve routing issues](https://github.com/kubernetes/kubernetes/issues/63900#issuecomment-389567090)
