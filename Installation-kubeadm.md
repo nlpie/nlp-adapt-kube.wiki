@@ -1,11 +1,21 @@
 ## PREREQUISITES
 
+### install Docker
+* e.g., `sudo yum install docker` (on RHEL)
+
+### install kubeadm
+* see [Installing kubeadm](https://kubernetes.io/docs/setup/independent/install-kubeadm/)
+
 ### on each node for each user ->
 * `sudo groupadd docker`
 * `sudo usermod -aG docker $USER`
 * `sudo chown "$USER":"$USER" /home/"$USER"/.docker -R`
 * `sudo chmod g+rwx "/home/$USER/.docker" -R`
 * `sudo usermod -aG docker $USER`
+
+* `sudo su -`
+* `systemctl enable docker && systemctl start docker`
+* `systemctl enable kubelet && systemctl start kubelet`
 
 ### each node:
 * `sudo su -`
@@ -15,37 +25,32 @@
 * sudo swapoff -a (or for permanent solution:)
 * sudo vi /etc/fstab and edit out swap drive`
 
-## install docker and kubeadm, kubectl, kubelet as per https://kubernetes.io/docs/setup/independent/install-kubeadm/
-
-* `sudo su -`
-* `systemctl enable docker && systemctl start docker`
-* `systemctl enable kubelet && systemctl start kubelet`
-
-* `sudo iptables -I INPUT -p tcp -m tcp --dport 6443 -j ACCEPT`
+* `sudo iptables -I INPUT -p tcp -m tcp --dport 6443 -j ACCEPT` (NB: may need OVERRIDE rule, depending on policy)
 * `sudo /sbin/service iptables save`
 * `sudo service iptables restart`
 
-->also add ports 443 for port forwarding
-->and port 10250 
-->and sudo iptables -P FORWARD ACCEPT
 
 ## CLUSTER SETUP
+* see [Creating a cluster](https://kubernetes.io/docs/setup/independent/create-cluster-kubeadm/)
+
 ### Tear down:
 * `kubectl get nodes`
 * `kubectl drain <node name> --delete-local-data --force --ignore-daemonsets`
 * `kubectl delete node <node name>`
 * `kubeadm reset`
 
-### Build cluster:
+### Build cluster (NB: assuming Calico is the CNI):
 * `kubeadm init --pod-network-cidr=192.168.0.0/16`
+* `kubectl apply -f https://docs.projectcalico.org/v3.3/getting-started/kubernetes/installation/hosted/rbac-kdd.yaml`
+* `kubectl apply -f https://docs.projectcalico.org/v3.3/getting-started/kubernetes/installation/hosted/kubernetes-datastore/calico-networking/1.7/calico.yaml`
 
-### permissions to run kube as non-root:
+### permissions to run `kubectl` as non-root:
 * `mkdir -p $HOME/.kube`
 * `sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config`
 * `sudo chown $(id -u):$(id -g) $HOME/.kube/config`
 
-### add cni:
-* `kubectl apply -f https://docs.projectcalico.org/v3.1/getting-started/kubernetes/installation/hosted/rbac-kdd.yaml`
-* `kubectl apply -f https://docs.projectcalico.org/v3.1/getting-started/kubernetes/installation/hosted/kubernetes-datastore/calico-networking/1.7/calico.yaml`
+## run command returned by `kubeinit` (`sudo kubeadm join (token and csr output here)`) with token output on all nodes to join
+* To add new nodes in existing cluster: `kubeadm token create --print-join-command`
 
-run command with token output on all nodes to join
+## Issues:
+* CoreDNS not routing properly: [Modified CoreDNS service to resolve routing issues](https://github.com/kubernetes/kubernetes/issues/63900#issuecomment-389567090)
