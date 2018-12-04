@@ -60,3 +60,5 @@
 
 ## Issues:
 * CoreDNS not routing properly: [Modified CoreDNS service to resolve routing issues](https://github.com/kubernetes/kubernetes/issues/63900#issuecomment-389567090)
+* Currently need to install all docker images on all worker nodes. TODO: add `nodeselector` [Kuberenetes node selector](https://kubernetes.io/docs/concepts/configuration/assign-pod-node/#nodeselector) or figure out how to pull Docker images from private repo.
+
