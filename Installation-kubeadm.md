@@ -54,7 +54,7 @@
 * `sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config`
 * `sudo chown $(id -u):$(id -g) $HOME/.kube/config`
 
-## Joining nodes to mastder:
+### Joining nodes to master:
 * run command returned by `kubeinit` (`sudo kubeadm join (token and csr output here)`) with token output on all nodes to join
 * to add new nodes in existing cluster: `kubeadm token create --print-join-command`
 
