@@ -6,43 +6,36 @@
 ### install kubeadm
 * see [Installing kubeadm](https://kubernetes.io/docs/setup/independent/install-kubeadm/)
 
-### on each node for each user ->
+## On each node for each user
+
 * `sudo groupadd docker`
 * `sudo usermod -aG docker $USER`
 * `sudo chown "$USER":"$USER" /home/"$USER"/.docker -R`
 * `sudo chmod g+rwx "/home/$USER/.docker" -R`
 * `sudo usermod -aG docker $USER`
 
+### Odds and ends
 * `sudo su -`
 * `systemctl enable docker && systemctl start docker`
 * `systemctl enable kubelet && systemctl start kubelet`
-
-### each node:
-* `sudo su -`
 * `echo '1' > /proc/sys/net/bridge/bridge-nf-call-iptables 
 
 ### Disable swap:
 * sudo swapoff -a (or for permanent solution:)
 * sudo vi /etc/fstab and edit out swap drive`
 
-### On master node only
+## On master node only
 * `sudo iptables -I INPUT -p tcp -m tcp --dport 6443 -j ACCEPT` (NB: may need OVERRIDE rule, depending on policy)
 * `sudo /sbin/service iptables save`
 * `sudo service iptables restart`
 
-### On worker nodes
+## On worker nodes
 * `sudo iptables -I INPUT -p tcp -m tcp --dport 10250 -j ACCEPT` (NB: may need OVERRIDE rule, depending on policy)
 * `sudo /sbin/service iptables save`
 * `sudo service iptables restart`
 
 ## CLUSTER SETUP
 * see [Creating a cluster](https://kubernetes.io/docs/setup/independent/create-cluster-kubeadm/)
-
-### Tear down:
-* `kubectl get nodes`
-* `kubectl drain <node name> --delete-local-data --force --ignore-daemonsets`
-* `kubectl delete node <node name>`
-* `kubeadm reset`
 
 ### Build cluster (NB: assuming Calico is the CNI):
 * `kubeadm init --pod-network-cidr=192.168.0.0/16`
@@ -58,7 +51,12 @@
 * run command returned by `kubeinit` (`sudo kubeadm join (token and csr output here)`) with token output on all nodes to join
 * to add new nodes in existing cluster: `kubeadm token create --print-join-command`
 
+### Tear down:
+* `kubectl get nodes`
+* `kubectl drain <node name> --delete-local-data --force --ignore-daemonsets`
+* `kubectl delete node <node name>`
+* `kubeadm reset`
+
 ## Issues:
 * CoreDNS not routing properly: [Modified CoreDNS service to resolve routing issues](https://github.com/kubernetes/kubernetes/issues/63900#issuecomment-389567090)
 * Currently need to install all docker images on all worker nodes. TODO: add `nodeselector` [Kuberenetes node selector](https://kubernetes.io/docs/concepts/configuration/assign-pod-node/#nodeselector) or figure out how to pull Docker images from private repo.
-
