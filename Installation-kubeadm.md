@@ -1,9 +1,9 @@
 ## PREREQUISITES
 
-### install Docker
+### Install Docker
 * e.g., `sudo yum install docker` (on RHEL)
 
-### install kubeadm
+## Install kubeadm
 * see [Installing kubeadm](https://kubernetes.io/docs/setup/independent/install-kubeadm/)
 
 ## On each node for each user
