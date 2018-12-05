@@ -1,27 +1,27 @@
 # [Installing Argo Workflow Manager](https://github.com/argoproj/argo/blob/master/demo.md) 
 
 ## Download (for linux -> MacOS instructions, go to link above)
-`curl -sSL -o /usr/local/bin/argo https://github.com/argoproj/argo/releases/download/v2.2.1/argo-linux-amd64
+* `curl -sSL -o /usr/local/bin/argo https://github.com/argoproj/argo/releases/download/v2.2.1/argo-linux-amd64
 chmod +x /usr/local/bin/argo`
 
 ## Create container, UI and configure the service account to run workflows
 
-`kubectl create ns argo`
-`kubectl apply -n argo -f https://raw.githubusercontent.com/argoproj/argo/v2.2.1/manifests/install.yaml`
-`kubectl create rolebinding default-admin --clusterrole=admin --serviceaccount=default:default`
+* `kubectl create ns argo`
+* `kubectl apply -n argo -f https://raw.githubusercontent.com/argoproj/argo/v2.2.1/manifests/install.yaml`
+* `kubectl create rolebinding default-admin --clusterrole=admin --serviceaccount=default:default`
 
 
 ### Run Workflows
 
-`argo submit <path to nlp-adapt-kube/argo-k8s/adapt-wf.yml>`
+* `argo submit <path to nlp-adapt-kube/argo-k8s/adapt-wf.yml>`
 
 ### Monitor Workflow
 
-`argo list` (got pod name)
-`argo get <pod name>`
+* `argo list` (got pod name)
+* `argo get <pod name>`
 
 ### Monitor log
 
-`argo get <pod name>`
-`argo logs <specific pod name for step>`
+* `argo get <pod name>`
+* `argo logs <specific pod name for step>`
 
