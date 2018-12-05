@@ -1,20 +1,21 @@
-## PREREQUISITES
+# PREREQUISITES
 
-### Install Docker
+## Install Docker:
 * e.g., `sudo yum install docker` (on RHEL)
 
-## Install kubeadm
+## Install kubeadm:
 * see [Installing kubeadm](https://kubernetes.io/docs/setup/independent/install-kubeadm/)
 
-## On each node for each user
-
+## On each node for each user:
 * `sudo groupadd docker`
 * `sudo usermod -aG docker $USER`
 * `sudo chown "$USER":"$USER" /home/"$USER"/.docker -R`
 * `sudo chmod g+rwx "/home/$USER/.docker" -R`
 * `sudo usermod -aG docker $USER`
 
-### Odds and ends
+## On each node 
+
+### Odds and ends:
 * `sudo su -`
 * `systemctl enable docker && systemctl start docker`
 * `systemctl enable kubelet && systemctl start kubelet`
@@ -24,12 +25,12 @@
 * sudo swapoff -a (or for permanent solution:)
 * sudo vi /etc/fstab and edit out swap drive`
 
-## On master node only
+## On master node only:
 * `sudo iptables -I INPUT -p tcp -m tcp --dport 6443 -j ACCEPT` (NB: may need OVERRIDE rule, depending on policy)
 * `sudo /sbin/service iptables save`
 * `sudo service iptables restart`
 
-## On worker nodes
+## On worker nodes:
 * `sudo iptables -I INPUT -p tcp -m tcp --dport 10250 -j ACCEPT` (NB: may need OVERRIDE rule, depending on policy)
 * `sudo /sbin/service iptables save`
 * `sudo service iptables restart`
@@ -42,7 +43,7 @@
 * `kubectl apply -f https://docs.projectcalico.org/v3.3/getting-started/kubernetes/installation/hosted/rbac-kdd.yaml`
 * `kubectl apply -f https://docs.projectcalico.org/v3.3/getting-started/kubernetes/installation/hosted/kubernetes-datastore/calico-networking/1.7/calico.yaml`
 
-### permissions to run `kubectl` as non-root:
+### Set permissions to run `kubectl` as non-root:
 * `mkdir -p $HOME/.kube`
 * `sudo cp -i /etc/kubernetes/admin.conf $HOME/.kube/config`
 * `sudo chown $(id -u):$(id -g) $HOME/.kube/config`
@@ -51,7 +52,7 @@
 * run command returned by `kubeinit` (`sudo kubeadm join (token and csr output here)`) with token output on all nodes to join
 * to add new nodes in existing cluster: `kubeadm token create --print-join-command`
 
-### Tear down:
+### Tear down cluster:
 * `kubectl get nodes`
 * `kubectl drain <node name> --delete-local-data --force --ignore-daemonsets`
 * `kubectl delete node <node name>`
