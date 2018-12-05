@@ -1,6 +1,6 @@
-# [Installing Argo Workflow Manager](https://github.com/argoproj/argo/blob/master/demo.md) 
+# [Installing Argo Workflow Manager for use in kubeadm Cluster](https://github.com/argoproj/argo/blob/master/demo.md) 
 
-## Download (for linux -> MacOS instructions, go to link above)
+## Download (for linux only)
 * `curl -sSL -o /usr/local/bin/argo https://github.com/argoproj/argo/releases/download/v2.2.1/argo-linux-amd64
 chmod +x /usr/local/bin/argo`
 
