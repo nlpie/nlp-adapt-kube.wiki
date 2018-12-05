@@ -19,11 +19,11 @@
 * `sudo su -`
 * `systemctl enable docker && systemctl start docker`
 * `systemctl enable kubelet && systemctl start kubelet`
-* `echo '1' > /proc/sys/net/bridge/bridge-nf-call-iptables 
+* `echo '1' > /proc/sys/net/bridge/bridge-nf-call-iptables` 
 
 ### Disable swap:
-* sudo swapoff -a (or for permanent solution:)
-* sudo vi /etc/fstab and edit out swap drive`
+* `sudo swapoff -a` (or for permanent solution:)
+* `sudo vi /etc/fstab` and edit out swap drive`
 
 ## On master node only:
 * `sudo iptables -I INPUT -p tcp -m tcp --dport 6443 -j ACCEPT` (NB: may need OVERRIDE rule, depending on policy)
