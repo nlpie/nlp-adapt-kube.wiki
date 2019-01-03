@@ -53,8 +53,12 @@
 * to add new nodes in existing cluster: `kubeadm token create --print-join-command`
 
 ### Tear down cluster:
+
+#### To cordon nodes:
 * `kubectl get nodes`
 * `kubectl drain <node name> --delete-local-data --force --ignore-daemonsets`
+
+#### To destroy nodes:
 * `kubectl delete node <node name>`
 * `kubeadm reset`
 
