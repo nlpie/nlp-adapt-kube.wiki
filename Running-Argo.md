@@ -34,3 +34,7 @@ chmod +x /usr/local/bin/argo`
 #### Determine on which node a pod is running
 
 * `kubectl get pod -o wide`
+
+#### SSH into a pod
+
+* `kubectl exec -it <pod name> -- /bin/bash`
