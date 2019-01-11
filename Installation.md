@@ -1,6 +1,7 @@
 ## MiniKube is a good way to create a single node Kubernetes cluster for testing and proof of concept. 
 
-NB: We are currently working on a single master/multi-node cluster using KubeAdm
+NB: We are currently working on a single master/multi-node cluster using [KubeAdm](https://github.com/nlpie/nlp-adapt-kube/wiki/Installation-kubeadm)
+
 * Start minikube VM<br>
 
 `minikube --memory 3000 --cpus 2 --disk-size 60g start` (set environment with memory, cpu and disk)
