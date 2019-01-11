@@ -1,7 +1,9 @@
-* Start minikube VM<br>
-We use MiniKube to create a single node Kubernetes cluster. (NB: We are currently working on a single master/multi-node cluster using KubeAdm)
+## MiniKube is a good way to create a single node Kubernetes cluster for testing and proof of concept. 
 
-`minikube --memory 3000 --cpus 2 --disk-size 60g start`
+NB: We are currently working on a single master/multi-node cluster using KubeAdm
+* Start minikube VM<br>
+
+`minikube --memory 3000 --cpus 2 --disk-size 60g start` (set environment with memory, cpu and disk)
 
 * Set environment to MiniKube<br>
 In order to make all Docker images available to MiniKube, we issue the command `eval $(minikube docker-env)`
