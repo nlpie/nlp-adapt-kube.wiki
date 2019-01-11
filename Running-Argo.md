@@ -1,5 +1,7 @@
 ## [Argo Workflow Manager for use in kubeadm Cluster](https://github.com/argoproj/argo/blob/master/demo.md) 
 
+(See [Argo getting started](https://github.com/argoproj/argo/blob/master/demo.md) for more detail)
+
 ### One time only:
 
 #### Download (for linux only)
