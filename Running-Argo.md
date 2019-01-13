@@ -1,7 +1,5 @@
 ## [Docker/k8s/Argo Examples](https://github.com/argoproj/argo/blob/master/demo.md) 
 
-(See [Argo getting started](https://github.com/argoproj/argo/blob/master/demo.md) for more detail)
-
 ### Examples
 
 #### Run Workflows
