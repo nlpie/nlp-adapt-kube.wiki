@@ -36,7 +36,7 @@
 * `sudo service iptables restart`
 
 ## CLUSTER SETUP
-* see [Creating a single master cluster](https://kubernetes.io/docs/setup/independent/create-cluster-kubeadm/)
+* see [Creating a single master cluster for details](https://kubernetes.io/docs/setup/independent/create-cluster-kubeadm/)
 
 ### Build cluster (NB: assuming Calico is the CNI):
 ([Install details here](https://kubernetes.io/docs/setup/independent/create-cluster-kubeadm/#pod-network))
