@@ -21,6 +21,11 @@
 * `systemctl enable kubelet && systemctl start kubelet`
 * `echo '1' > /proc/sys/net/bridge/bridge-nf-call-iptables` 
 
+-- for calico cni --
+* `sudo iptables -I cali-failsafe-in -p tcp --match multiport --dport 179 -j ACCEPT` 
+* `sudo /sbin/service iptables save`
+* `sudo service iptables restart`
+
 ### Disable swap:
 * `sudo swapoff -a` (or for permanent solution:)
 * `sudo vi /etc/fstab` and edit out swap drive`
