@@ -21,11 +21,6 @@
 * `systemctl enable kubelet && systemctl start kubelet`
 * `echo '1' > /proc/sys/net/bridge/bridge-nf-call-iptables` 
 
--- for calico cni --
-* `sudo iptables -I cali-failsafe-in -p tcp --match multiport --dport 179 -j ACCEPT` 
-* `sudo /sbin/service iptables save`
-* `sudo service iptables restart`
-
 ### Disable swap:
 * `sudo swapoff -a` (or for permanent solution:)
 * `sudo vi /etc/fstab` and edit out swap drive`
@@ -48,6 +43,11 @@
 * `kubeadm init --pod-network-cidr=192.168.0.0/16` (initialize)
 * `kubectl apply -f https://docs.projectcalico.org/v3.3/getting-started/kubernetes/installation/hosted/rbac-kdd.yaml` 
 * `kubectl apply -f https://docs.projectcalico.org/v3.3/getting-started/kubernetes/installation/hosted/kubernetes-datastore/calico-networking/1.7/calico.yaml`
+
+-- for calico cni (**to be done on all nodes post installation of Calico**) --
+* `sudo iptables -I cali-failsafe-in -p tcp --match multiport --dport 179 -j ACCEPT` 
+* `sudo /sbin/service iptables save`
+* `sudo service iptables restart`
 
 ### Set permissions to run `kubectl` as non-root:
 * `mkdir -p $HOME/.kube`
