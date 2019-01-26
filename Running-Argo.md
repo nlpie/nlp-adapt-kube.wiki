@@ -26,4 +26,4 @@
 
 #### SSH into a k8s pod
 
-* `kubectl exec -it <pod name> -- /bin/bash`
+* `kubectl run -it --rm --image=<docker image name> <aliased name>`
