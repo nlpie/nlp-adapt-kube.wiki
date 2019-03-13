@@ -40,7 +40,7 @@ Ubuntu:<br/>
 
 ***Configure MiniKube (only need to do once)***
 `minikube config set memory 8000`<br/>
-`minikube config set cpu 2`<br/>
+`minikube config set cpus 2`<br/>
 `minikube set disk-size 100000MB`<br/>
 
 **kubectl** (Kubernetes command line utility): <br/> 
@@ -69,7 +69,7 @@ Ubuntu:<br/>
 
 * Start minikube VM<br>
 
-`minikube --memory 3000 --cpus 2 --disk-size 60g start` (set environment with memory, cpu and disk)
+`minikube --memory 3000 --cpus 2 --disk-size 60g start` (set environment with memory, cpu and disk: only needs to be done first time you run minikube; otherwise `minikube start` is what to do)
 
 * Set environment to MiniKube<br>
 In order to make all Docker images available to MiniKube, we issue the command `eval $(minikube docker-env)`
