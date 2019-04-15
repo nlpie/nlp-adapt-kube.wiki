@@ -5,7 +5,7 @@
 
 ## Install kubeadm:
 * see [Installing kubeadm](https://kubernetes.io/docs/setup/independent/install-kubeadm/) (see specific instructions for your OS here)
-* run `kubeadm init` to create configuration
+* run `kubeadm init` to create configuration (only on new nodes before joining cluster)
 
 ## On each node for each user:
 * `sudo groupadd docker`
