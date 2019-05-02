@@ -69,6 +69,14 @@
 * `kubectl delete node <node name>`
 * `kubeadm reset`
 
-## Issues:
-* CoreDNS not routing properly: [Modified CoreDNS service to resolve routing issues](https://github.com/kubernetes/kubernetes/issues/63900#issuecomment-389567090)
-* Currently need to install all docker images on all worker nodes if not using `nodeselector` for pod placement [Kuberenetes node selector](https://kubernetes.io/docs/concepts/configuration/assign-pod-node/#nodeselector).
+#### Node selector
+* `kubectl get nodes --show-labels`
+* `kubectl label --overwrite=true nodes atlas0.ahc.umn.edu node=atlas0 # add label`
+
+#### Dashboard UI:
+* Install: https://docs.aws.amazon.com/eks/latest/userguide/dashboard-tutorial.html
+* Accessing: https://docs.oracle.com/cd/E52668_01/E88884/html/kube_admin_dashboard.html
+
+**TODO:** 
+* Add example workflows
+* Monitoring commands (get/describe/top/etc.)
