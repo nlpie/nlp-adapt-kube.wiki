@@ -1,0 +1,3 @@
+- [[Installation MiniKube/ Getting Started|Installation]]
+- [[Installation Argo|Installation-argo]]
+- [[Installation kubeadm/ Getting Started|Installation-kubeadm]]
