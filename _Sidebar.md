@@ -1,9 +1,8 @@
 # General
 - [[Home]]
 - [[Prerequisites|Prereq]]
-- [[Installation MiniKube/ Getting Started|Installation]]
-- [[Installation Argo|Installation-argo]]
-- [[Installation kubeadm/ Getting Started|Installation-kubeadm]]
+- [[Docker|Docker]]
+- [[Kubernetes|Kubernetes]]
 - [[Running NLP-ADAPT-Kube Examples|Running-Argo]]
 
 # Features
