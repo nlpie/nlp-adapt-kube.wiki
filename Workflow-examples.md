@@ -14,20 +14,6 @@
 1. `argo get <pod name>`
 2. `argo logs <specific pod name for step in workflow>`
 
-#### Determine on which node a particular pod is running
-
-2. `kubectl get pod -o wide`
-
-#### View Docker real time stats
-
-1. `docker stats`
-
-#### SSH into a k8s pod
-
-* `kubectl run -it --rm --image=<docker image name> <aliased name>` # from image
-* `kubectl exec -it <running pd> -- /bin/bash` # from running pod
-
-
 -----
 
 ## Templates 
