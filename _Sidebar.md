@@ -3,7 +3,7 @@
 - [[Prerequisites|Prereq]]
 - [[Docker|Docker]]
 - [[Kubernetes|Kubernetes]]
-- [[Argo|Installation-argo]]
+- [[Argo|argo]]
 - [[Workflows|Running-Argo]]
 - [[Utilities|tools]]
 
