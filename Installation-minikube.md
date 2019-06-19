@@ -1,6 +1,6 @@
 ## Minikube Installation (MacOS and Ubuntu 16.04 >) (see [here](https://github.com/nlpie/nlp-adapt-kube/wiki/Installation-kubeadm) for Kubeadm cluster installation) 
 
-_MiniKube is a good way to create a single node Kubernetes cluster for testing and proof of concept. _
+_MiniKube is a good way to create a single node Kubernetes cluster for testing and proof of concept._
 
 **Requirements:**
 
