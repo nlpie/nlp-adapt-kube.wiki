@@ -6,7 +6,7 @@
 
 1. `docker stats`
 
-## SSH into a k8s pod
+## ssh into a pod
 
 * `kubectl run -it --rm --image=<docker image name> <aliased name>` # from image
 * `kubectl exec -it <running pd> -- /bin/bash` # from running pod
