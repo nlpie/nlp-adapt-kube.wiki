@@ -1,2 +1,2 @@
-- [[Installation MiniKube/ Getting Started|Installation]]
-- [[Installation kubeadm/ Getting Started|Installation-kubeadm]]
+- [[Getting Started/ local cluster|Installation]]
+- [[Getting Started/ multi-node single master cluster|Installation-kubeadm]]
