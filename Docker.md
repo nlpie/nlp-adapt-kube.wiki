@@ -1,7 +1,7 @@
 # Installing Docker 
 
 MacOS:<br/> 
-`brew install docker`
+* `brew install docker`
 
 RHEL:<br/>
 
