@@ -12,7 +12,7 @@ MacOS:<br/>
 Ubuntu:<br/>
 1. `sudo apt-get install virtualbox`
 
-_**MiniKube VM (used for local kubernetes cluster development)**<br/> _
+_**MiniKube VM (used for local kubernetes cluster development)**<br/>_
 
 MacOS:<br/> 
 1. `brew cask install minikube`
