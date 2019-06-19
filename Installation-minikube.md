@@ -31,7 +31,7 @@ _***Configure MiniKube (only need to do once)***_
 `minikube config set cpus 2`<br/>
 `minikube set disk-size 100000MB`<br/>
 
-_**kubectl** (Kubernetes command line utility): <br/> _
+_**kubectl** (Kubernetes command line utility): <br/>_
 
 MacOS:<br/> 
 `brew install kubernetes-cli`
