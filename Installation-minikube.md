@@ -6,51 +6,51 @@ _MiniKube is a good way to create a single node Kubernetes cluster for testing D
  
 _**VirtualBox**<br/>_
 
-MacOS: `brew install caskroom/cask/virtualbox`
+MacOS:<br/>
+1. `brew install caskroom/cask/virtualbox`
 
 Ubuntu:<br/>
-`sudo apt-get install virtualbox`
+1. `sudo apt-get install virtualbox`
 
 _**MiniKube VM (used for local kubernetes cluster development)**<br/> _
 
 MacOS:<br/> 
-`brew cask install minikube`
+1. `brew cask install minikube`
 
 Ubuntu:<br/>
-`curl -Lo minikube https://storage.googleapis.com/minikube/releases/v0.28.2/minikube-linux-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/`
+1. `curl -Lo minikube https://storage.googleapis.com/minikube/releases/v0.28.2/minikube-linux-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/`
 
 _***Configure MiniKube (only need to do once)***_
-`minikube config set memory 8000`<br/>
-`minikube config set cpus 2`<br/>
-`minikube set disk-size 100000MB`<br/>
+1. `minikube config set memory 8000`<br/>
+2. `minikube config set cpus 2`<br/>
+3. `minikube set disk-size 100000MB`<br/>
 
 _**kubectl** (Kubernetes command line utility): <br/>_
 
 MacOS:<br/> 
-`brew install kubernetes-cli`
+1.`brew install kubernetes-cli`
 
 Ubuntu:<br/>
-`sudo apt-get update && sudo apt-get install -y apt-transport-https`<br/>
-`curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -`<br/>
-`sudo touch /etc/apt/sources.list.d/kubernetes.list`<br/>
-`echo "deb http://apt.kubernetes.io/ kubernetes-xenial main" | sudo tee -a /etc/apt/sources.list.d/kubernetes.list`<br/>
-`sudo apt-get update`<br/>
-`sudo apt-get install -y kubectl`<br/>
+1. `sudo apt-get update && sudo apt-get install -y apt-transport-https`<br/>
+2. `curl -s https://packages.cloud.google.com/apt/doc/apt-key.gpg | sudo apt-key add -`<br/>
+3. `sudo touch /etc/apt/sources.list.d/kubernetes.list`<br/>
+4. `echo "deb http://apt.kubernetes.io/ kubernetes-xenial main" | sudo tee -a /etc/apt/sources.list.d/kubernetes.list`<br/>
+5. `sudo apt-get update`<br/>
+6. `sudo apt-get install -y kubectl`<br/>
 
 _**bash-completion (needed to use for auto-completion of `kubectl` commands)**_
 MacOS:<br/>
-`brew install bash-completion`
+1. `brew install bash-completion`
 
 RHEL:<br/>
-`yum install bash-completion`
+1. `yum install bash-completion`
 
 ## Minikube usage
 
-* Start minikube VM<br>
-
+* Start minikube VM<br/>
 `minikube --memory 3000 --cpus 2 --disk-size 60g start` (set environment with memory, cpu and disk: only needs to be done first time you run minikube; otherwise `minikube start` is what to do)
 
-* Set environment to MiniKube<br>
+* Set environment to MiniKube<br/>
 In order to make all Docker images available to MiniKube, we issue the command 
 `eval $(minikube docker-env)`
 
