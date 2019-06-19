@@ -3,7 +3,7 @@
 - [[Prerequisites|Prereq]]
 - [[Docker|Docker]]
 - [[Kubernetes|Kubernetes]]
-- [[Running NLP-ADAPT-Kube Examples|Running-Argo]]
+- [[Example Workflows|Running-Argo]]
 
 # Features
 
