@@ -11,3 +11,15 @@
 * `kubectl create rolebinding default-admin --clusterrole=admin --serviceaccount=default:default`
 
 [See examples with Argo worflows using Docker and Kubernetes](https://github.com/nlpie/nlp-adapt-kube/wiki/Running-Argo)
+
+
+* Submit Argo workflow
+`argo submit ~/development/nlp/nlpie/nlp-adapt/argo/biomedicus-elastic-nlptab-wf.yml`
+
+* Monitor Argo workflow<br>
+   * get POD ID<br>
+   `argo list`<br>
+   * get POD status<br>
+   `argo get <POD ID>`<br>
+   * view POD log<br>
+   `argo log <POD ID><br>
