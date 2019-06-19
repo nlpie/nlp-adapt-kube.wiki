@@ -1,5 +1,7 @@
 # Installation: 
 
+Requirements: TODO
+
 MacOS:<br/> 
 1. `brew install docker`
 
