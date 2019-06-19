@@ -9,9 +9,9 @@ _**Docker** <br/>_
 MacOS:<br/> 
 `brew install docker`
 
-Ubuntu: (not needed)
+Ubuntu:<br/> 
  
-_**VirtualBox**<br/> _
+_**VirtualBox**<br/>_
 
 MacOS: `brew install caskroom/cask/virtualbox`
 
@@ -73,9 +73,7 @@ Each process within NLP-ADAPT-Kube is containerized using a Docker image.
 
 To build an image you first need to download the source to the appropriate directory.
 
-Next, build the Docker image:
-
-`cd ..`
+Next, build the Docker image within the directory:
 
 `docker build -t image_name .`
 
