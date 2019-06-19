@@ -1,2 +1,2 @@
-- [[Getting Started/ local cluster|Installation-minikube]]
-- [[Getting Started/ multi-node single master cluster|Installation-kubeadm]]
+- [[Getting Started/ local cluster|minikube]]
+- [[Getting Started/ multi-node single master cluster|kubeadm]]
