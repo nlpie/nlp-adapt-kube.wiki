@@ -44,13 +44,6 @@ MacOS:<br/>
 RHEL:<br/>
 `yum install bash-completion`
 
-**Argo** (used to control steps in a workflow of Docker containers) :<br/>
-MacOS:<br/>
-`brew install argoproj/tap/argo`<br/>
-
-Ubuntu:<br/> 
-`sudo curl -sSL -o /usr/local/bin/argo https://github.com/argoproj/argo/releases/download/v2.1.1/argo-linux-amd64`
-
 ## Minikube usage
 
 * Start minikube VM<br>
