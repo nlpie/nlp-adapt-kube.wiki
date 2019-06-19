@@ -1,6 +1,6 @@
 ## System
 
-[Minikube single node cluster](https://github.com/nlpie/nlp-adapt-kube/wiki/Installation): 
+[Minikube single node cluster](https://github.com/nlpie/nlp-adapt-kube/wiki/Installation-minikube): 
 
 * Minimum 16 GB RAM and 200 GB disk space.
 
