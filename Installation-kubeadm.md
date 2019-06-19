@@ -1,18 +1,9 @@
 # PREREQUISITES
 
-## Install Docker:
-* e.g., `sudo yum install docker` (on RHEL)
-
 ## Install kubeadm:
 * see [Installing kubeadm](https://kubernetes.io/docs/setup/independent/install-kubeadm/) (see specific instructions for your OS here)
 * run `kubeadm init` to create configuration (only on new nodes before joining cluster)
 
-## On each node for each user:
-* `sudo groupadd docker`
-* `sudo usermod -aG docker $USER`
-* `sudo chown "$USER":"$USER" /home/"$USER"/.docker -R`
-* `sudo chmod g+rwx "/home/$USER/.docker" -R`
-* `sudo usermod -aG docker $USER`
 
 ## On each node 
 
