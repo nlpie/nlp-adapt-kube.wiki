@@ -4,8 +4,8 @@
 - [[Docker|Docker]]
 - [[Kubernetes|Kubernetes]]
 - [[Argo|Installation-argo]]
+- [[Workflows|Running-Argo]]
 - [[Utilities|tools]]
-- [[Example Workflows|Running-Argo]]
 
 # Features
 
