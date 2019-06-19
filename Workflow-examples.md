@@ -1,5 +1,3 @@
-## [Docker/k8s/Argo Examples](https://github.com/argoproj/argo/blob/master/demo.md) 
-
 ### Examples
 
 #### Run Workflows
@@ -45,3 +43,6 @@
 #### Environment variables 
 #### livenessProbe 
 #### command execution
+
+## References:
+### [Argo Examples](https://github.com/argoproj/argo/blob/master/demo.md) 
