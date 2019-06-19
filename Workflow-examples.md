@@ -32,16 +32,16 @@
 
 -----
 
-** Templates **
+## Templates 
 
-*** Types: ***
-**** Container pods ****
-**** Service/Deployment ****
-**** Daemon processes ****
+### Types:
+#### Container pods
+#### Service/Deployment
+#### Daemon processes 
 
-*** YAML key types: ***
-**** Parallel/serial steps ****
-**** Replicas/withSequence ****
-**** Environment variables ****
-**** livenessProbe ****
-**** command execution ****
+### YAML key types: 
+#### Parallel/serial steps 
+#### Replicas/withSequence 
+#### Environment variables 
+#### livenessProbe 
+#### command execution
