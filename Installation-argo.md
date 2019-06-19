@@ -13,9 +13,9 @@ Ubuntu:<br/>
 
 #### Create container, UI and configure the service account to run workflows
 
-* `kubectl create ns argo`
-* `kubectl apply -n argo -f https://raw.githubusercontent.com/argoproj/argo/stable/manifests/install.yaml`
-* `kubectl create rolebinding default-admin --clusterrole=admin --serviceaccount=default:default`
+1. `kubectl create ns argo`
+2. `kubectl apply -n argo -f https://raw.githubusercontent.com/argoproj/argo/stable/manifests/install.yaml`
+3. `kubectl create rolebinding default-admin --clusterrole=admin --serviceaccount=default:default`
 
 [See examples with Argo worflows using Docker and Kubernetes](https://github.com/nlpie/nlp-adapt-kube/wiki/Running-Argo)
 
@@ -23,9 +23,9 @@ Ubuntu:<br/>
 `argo submit ~/development/nlp/nlpie/nlp-adapt/argo/biomedicus-elastic-nlptab-wf.yml`
 
 * Monitor Argo workflow<br>
-   * get POD ID<br>
+   1. get POD ID<br>
    `argo list`<br>
-   * get POD status<br>
+   2. get POD status<br>
    `argo get <POD ID>`<br>
-   * view POD log<br>
+   3. view POD log<br>
    `argo log <POD ID><br>
