@@ -1,6 +1,6 @@
 (See [Argo getting started](https://github.com/argoproj/argo/blob/master/demo.md) for more detail)
 
-#### Instal CLI tool:
+#### Install CLI tool:
 
 * `curl -sSL -o /usr/local/bin/argo https://github.com/argoproj/argo/releases/download/v2.2.1/argo-linux-amd64`
 
