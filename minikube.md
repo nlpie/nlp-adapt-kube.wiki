@@ -1,7 +1,9 @@
 ## Installation (MacOS and Ubuntu 16.04 >) (see [here](https://github.com/nlpie/nlp-adapt-kube/wiki/Installation-kubeadm) for Kubeadm cluster installation) 
 
 _MiniKube is a good way to create a single node Kubernetes cluster for testing Docker containers within a Kubernetes/Argo workflow before deploying them into production._
- 
+
+Requirements: TODO
+
 _**VirtualBox**<br/>_
 
 MacOS:<br/>
