@@ -28,3 +28,20 @@
 
 * `kubectl run -it --rm --image=<docker image name> <aliased name>` # from image
 * `kubectl exec -it <running pd> -- /bin/bash` # from running pod
+
+
+-----
+
+** Templates
+
+*** Types:
+**** Container pods
+**** Service/Deployment
+**** Daemon processes
+
+*** YAML key types:
+**** Parallel/serial steps
+**** Replicas/withSequence
+**** Environment variables
+**** livenessProbe
+**** command execution
