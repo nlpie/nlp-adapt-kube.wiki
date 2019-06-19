@@ -1,11 +1,12 @@
 # Installing Docker 
 
 MacOS:<br/> 
-* `brew install docker`
+1. `brew install docker`
 
 RHEL:<br/>
 
-* `sudo yum install docker`
+1. `sudo yum install docker`
+2. `systemctl enable docker && systemctl start docker`
 
 On each node for each user:
 1. `sudo groupadd docker`
@@ -21,7 +22,8 @@ To build an image you first need to download the source to the appropriate direc
 
 Next, build the Docker image within the directory:
 
-`docker build -t image_name .`
+1. `docker build -t image_name .`
 
 ## List Docker images
-To list all Docker images in the MiniKube cluster, issue the command `docker list`
+To list all Docker images in the MiniKube cluster, issue the command: 
+1. `docker list`
