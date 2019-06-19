@@ -2,25 +2,25 @@
 
 #### Run Workflows
 
-* `argo submit <path to nlp-adapt-kube/argo-k8s/adapt-wf.yml>`
+1. `argo submit <path to nlp-adapt-kube/argo-k8s/adapt-wf.yml>`
 
 #### Monitor Workflow
 
-* `argo list` (got list of pods by name)
-* `argo get <pod name>`
+1. `argo list` (got list of pods by name)
+2. `argo get <pod name>`
 
 #### Monitor workflow log by pod name
 
-* `argo get <pod name>`
-* `argo logs <specific pod name for step in workflow>`
+1. `argo get <pod name>`
+2. `argo logs <specific pod name for step in workflow>`
 
-#### Determine on which node a pod is running
+#### Determine on which node a particular pod is running
 
-* `kubectl get pod -o wide`
+2. `kubectl get pod -o wide`
 
 #### View Docker real time stats
 
-* `docker stats`
+1. `docker stats`
 
 #### SSH into a k8s pod
 
