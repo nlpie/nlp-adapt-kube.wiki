@@ -1,36 +1,24 @@
-## MiniKube is a good way to create a single node Kubernetes cluster for testing and proof of concept. 
-
-NB: We are currently working on a single master/multi-node cluster using [KubeAdm](https://github.com/nlpie/nlp-adapt-kube/wiki/Installation-kubeadm)
-
 ## Minikube Installation (MacOS and Ubuntu 16.04 >) (see [here](https://github.com/nlpie/nlp-adapt-kube/wiki/Installation-kubeadm) for Kubeadm cluster installation) 
 
-**Docker CE** <br/> 
+_MiniKube is a good way to create a single node Kubernetes cluster for testing and proof of concept. _
+
+**Requirements:**
+
+_**Docker** <br/>_ 
 
 MacOS:<br/> 
 `brew install docker`
 
 Ubuntu: (not needed)
-
-**Ansible** (used to build source for creation of Docker images) 
-
-MacOS:<br/> 
-`brew install ansible`
-
-Ubuntu 16.04:<br/>
-`sudo apt-get update`<br/>
-`sudo apt-get install software-properties-common`<br/>
-`sudo apt-add-repository ppa:ansible/ansible`<br/>
-`sudo apt-get update`<br/>
-`sudo apt-get install ansible`<br/>
  
-**VirtualBox** (@ least version 5.2.8)**<br/> 
+_**VirtualBox**<br/> _
 
 MacOS: `brew install caskroom/cask/virtualbox`
 
 Ubuntu:<br/>
 `sudo apt-get install virtualbox`
 
-**MiniKube VM (used for local kubernetes cluster development)**<br/> 
+_**MiniKube VM (used for local kubernetes cluster development)**<br/> _
 
 MacOS:<br/> 
 `brew cask install minikube`
@@ -38,12 +26,12 @@ MacOS:<br/>
 Ubuntu:<br/>
 `curl -Lo minikube https://storage.googleapis.com/minikube/releases/v0.28.2/minikube-linux-amd64 && chmod +x minikube && sudo mv minikube /usr/local/bin/`
 
-***Configure MiniKube (only need to do once)***
+_***Configure MiniKube (only need to do once)***_
 `minikube config set memory 8000`<br/>
 `minikube config set cpus 2`<br/>
 `minikube set disk-size 100000MB`<br/>
 
-**kubectl** (Kubernetes command line utility): <br/> 
+_**kubectl** (Kubernetes command line utility): <br/> _
 
 MacOS:<br/> 
 `brew install kubernetes-cli`
@@ -56,7 +44,12 @@ Ubuntu:<br/>
 `sudo apt-get update`<br/>
 `sudo apt-get install -y kubectl`<br/>
 
-??? bash-completion (brew install bash-completion)
+_**bash-completion (needed to use for auto-completion of `kubectl` commands)**_
+MacOS:<br/>
+`brew install bash-completion`
+
+RHEL:<br/>
+`yum install bash-completion`
 
 **Argo** (used to control steps in a workflow of Docker containers) :<br/>
 MacOS:<br/>
@@ -72,37 +65,19 @@ Ubuntu:<br/>
 `minikube --memory 3000 --cpus 2 --disk-size 60g start` (set environment with memory, cpu and disk: only needs to be done first time you run minikube; otherwise `minikube start` is what to do)
 
 * Set environment to MiniKube<br>
-In order to make all Docker images available to MiniKube, we issue the command `eval $(minikube docker-env)`
+In order to make all Docker images available to MiniKube, we issue the command 
+`eval $(minikube docker-env)`
 
 * Build Docker image<br>
 Each process within NLP-ADAPT-Kube is containerized using a Docker image. 
 
-To build an image you first need to download and build the source.
-
-The following have Ansible playbooks that do this:
-
-- BioMedICUS
-- cTakes
-- MetaMap
-- Amicus
-
-First, `cd` to the Ansible playbook that you wish to run:
-
-`cd ~/development/nlpie_dev/nlp-adapt-kube/docker/amicus/playbooks`
-
-Then run the Ansible command:
-
-`ansible-playbook amicus.yml`
-
-This will set up all source code needed to build your Docker image.
+To build an image you first need to download the source to the appropriate directory.
 
 Next, build the Docker image:
 
 `cd ..`
 
 `docker build -t image_name .`
-
-NB: We will be making the Docker images available as tar files to those that have UMLS SnoMed licensing.
 
 * List Docker images
 To list all Docker images in the MiniKube cluster, issue the command `docker list`
@@ -124,4 +99,5 @@ If you need to ssh into the MiniKube cluster, issue the command `minikube ssh`
 
 * Stop (delete) MiniKube cluster
 `minikube stop` 
+
 (`minikube delete` NB: this command destroys everything in the MiniKube environment; only use if you plan on rebuilding everything)
