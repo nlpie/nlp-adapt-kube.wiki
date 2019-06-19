@@ -2,7 +2,7 @@
 
 #### Install CLI tool:
 
-* `curl -sSL -o /usr/local/bin/argo https://github.com/argoproj/argo/releases/download/v2.2.1/argo-linux-amd64`
+1. `curl -sSL -o /usr/local/bin/argo https://github.com/argoproj/argo/releases/download/v2.2.1/argo-linux-amd64`
 
 MacOS:<br/>
 1. `brew install argoproj/tap/argo`<br/>
