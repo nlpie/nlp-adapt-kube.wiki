@@ -9,7 +9,6 @@
 
 ### Odds and ends:
 * `sudo su -`
-* `systemctl enable docker && systemctl start docker`
 * `systemctl enable kubelet && systemctl start kubelet`
 * `echo '1' > /proc/sys/net/bridge/bridge-nf-call-iptables` 
 
