@@ -2,14 +2,7 @@
 
 _MiniKube is a good way to create a single node Kubernetes cluster for testing Docker containers within a Kubernetes/Argo workflow before deploying them into production._
 
-**Requirements:**
-
-_**Docker** <br/>_ 
-
-MacOS:<br/> 
-`brew install docker`
-
-Ubuntu:<br/> 
+**Requirements:*
  
 _**VirtualBox**<br/>_
 
@@ -67,18 +60,6 @@ Ubuntu:<br/>
 * Set environment to MiniKube<br>
 In order to make all Docker images available to MiniKube, we issue the command 
 `eval $(minikube docker-env)`
-
-* Build Docker image<br>
-Each process within NLP-ADAPT-Kube is containerized using a Docker image. 
-
-To build an image you first need to download the source to the appropriate directory.
-
-Next, build the Docker image within the directory:
-
-`docker build -t image_name .`
-
-* List Docker images
-To list all Docker images in the MiniKube cluster, issue the command `docker list`
 
 * Get service endpoint in browser
 `minikube service es`
