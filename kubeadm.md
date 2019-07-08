@@ -27,6 +27,10 @@ Requirements: TODO
 2. `sudo /sbin/service iptables save`
 3 `sudo service iptables restart`
 
+## Limit resources:
+On node you wish to limit resources used by kubernetes, add 
+`--system-reserved=cpu=500m,memory=1Gi` to the file `/etc/systemd/system/kubelet.service.d/10-kubeadm.conf`
+
 ## CLUSTER SETUP
 * see [Creating a single master cluster for details](https://kubernetes.io/docs/setup/independent/create-cluster-kubeadm/)
 
