@@ -29,7 +29,12 @@ Requirements: TODO
 
 ## Limit resources:
 On node you wish to limit resources used by kubernetes, add 
-`--system-reserved=cpu=500m,memory=1Gi` to the file `/etc/systemd/system/kubelet.service.d/10-kubeadm.conf`
+`# This is a file that the user can use for overrides of the kubelet args as a last resort. Preferably, the user should use`
+`# the .NodeRegistration.KubeletExtraArgs object in the configuration files instead. KUBELET_EXTRA_ARGS should be sourced from this file.`
+`EnvironmentFile=-/etc/sysconfig/kubelet`
+`ExecStart=`
+`ExecStart=/usr/bin/kubelet $KUBELET_KUBECONFIG_ARGS $KUBELET_CONFIG_ARGS $KUBELET_KUBEADM_ARGS $KUBELET_EXTRA_ARGS`
+`--system-reserved=cpu=500m,memory=1Gi`
 
 ## CLUSTER SETUP
 * see [Creating a single master cluster for details](https://kubernetes.io/docs/setup/independent/create-cluster-kubeadm/)
