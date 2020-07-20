@@ -17,6 +17,8 @@ Requirements: TODO
 * `sudo swapoff -a` (or for permanent solution:)
 * `sudo vi /etc/fstab` and edit out swap drive`
 
+### Expired certs: https://stackoverflow.com/questions/56320930/renew-kubernetes-pki-after-expired
+
 ## On master node only:
 1. `sudo iptables -I INPUT -p tcp -m tcp --dport 6443 -j ACCEPT` (NB: may need OVERRIDE rule, depending on policy)
 2. `sudo /sbin/service iptables save`
