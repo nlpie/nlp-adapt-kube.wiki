@@ -17,7 +17,6 @@ Requirements: TODO
 * `sudo swapoff -a` (or for permanent solution:)
 * `sudo vi /etc/fstab` and edit out swap drive`
 
-### Expired certs: https://stackoverflow.com/questions/56320930/renew-kubernetes-pki-after-expired
 
 ## On master node only:
 1. `sudo iptables -I INPUT -p tcp -m tcp --dport 6443 -j ACCEPT` (NB: may need OVERRIDE rule, depending on policy)
@@ -77,3 +76,6 @@ On node you wish to limit resources used by kubernetes, add
 **TODO:** 
 * Add example workflows
 * Monitoring commands (get/describe/top/etc.)
+
+
+## Expired certs: https://stackoverflow.com/questions/56320930/renew-kubernetes-pki-after-expired
